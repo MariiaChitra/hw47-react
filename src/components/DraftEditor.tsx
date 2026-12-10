@@ -1,5 +1,3 @@
-import React from 'react';
-
 interface DraftEditorProps {
     text: string;
     charCount: number;
@@ -9,14 +7,14 @@ interface DraftEditorProps {
     onTogglePreview: () => void;
 }
 
-export const DraftEditor: React.FC<DraftEditorProps> = ({
-                                                            text,
-                                                            charCount,
-                                                            showPreview,
-                                                            onTextChange,
-                                                            onClear,
-                                                            onTogglePreview,
-                                                        }) => {
+export function DraftEditor({
+                                text,
+                                charCount,
+                                showPreview,
+                                onTextChange,
+                                onClear,
+                                onTogglePreview,
+                            }: DraftEditorProps) {
     return (
         <div className="editor-container">
       <textarea
@@ -60,4 +58,4 @@ export const DraftEditor: React.FC<DraftEditorProps> = ({
             )}
         </div>
     );
-};
+}
